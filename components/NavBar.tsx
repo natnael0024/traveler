@@ -11,8 +11,8 @@ import Button from './Button'
 const NavBar = () => {
   const [toggle, setToggle] = useState(false)
   return (
-    <nav  className=' max-w-[1440px]  flex items-center justify-between mx-auto px-6 lg:px-52 3xl:px-0 py-2 md:gap-28 lg:py-5 '>
-      <Link href={"/"} className=' flex items-center'>
+    <nav  className=' max-w-[1440px]   flex items-center justify-between mx-auto lg:px-20 3xl:px-0 py-2 md:gap-28 lg:py-5 '>
+      <Link href={"/"} className='  flex items-center'>
         <Image src="/hilink-logo.svg" width={40} height={29} alt=''/>
         <h2 className=''>Traveler</h2>
       </Link>
